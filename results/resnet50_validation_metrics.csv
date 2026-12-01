@@ -1,0 +1,2 @@
+Model,Validation AUC,Accuracy at 0.5,Selected threshold,Sensitivity,Specificity
+ResNet50 transfer learning,0.9958731247974686,0.9762131303520457,0.3234456181526184,0.9859514687100894,0.9552238805970149

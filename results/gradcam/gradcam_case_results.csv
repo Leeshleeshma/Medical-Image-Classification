@@ -1,0 +1,17 @@
+dataset,model,outcome,npz_index,true_label,pred_label,prob_pneumonia_saved,validation_threshold,path,patient_id,view_position,finding_labels,patient_age,prob_pneumonia_recomputed,feature_height,feature_width,image_file
+Kaggle test,CNN from scratch,TP,236,1,1,0.9991788268089294,0.7426016926765442,,,,,,0.9991788268089294,56,56,results/gradcam/cnn_kaggle_tp_idx0236.png
+Kaggle test,CNN from scratch,TN,98,0,0,0.04023992270231247,0.7426016926765442,,,,,,0.040239930152893066,56,56,results/gradcam/cnn_kaggle_tn_idx0098.png
+Kaggle test,CNN from scratch,FP,16,0,1,0.9939377903938293,0.7426016926765442,,,,,,0.9939377903938293,56,56,results/gradcam/cnn_kaggle_fp_idx0016.png
+Kaggle test,CNN from scratch,FN,404,1,0,0.030551327392458916,0.7426016926765442,,,,,,0.030551323667168617,56,56,results/gradcam/cnn_kaggle_fn_idx0404.png
+NIH external,CNN from scratch,TP,230,1,1,0.997154176235199,0.7426016926765442,images_002/images/00003211_000.png,NIH-3211,PA,Pneumonia,39.0,0.997154176235199,56,56,results/gradcam/cnn_nih_tp_idx0230.png
+NIH external,CNN from scratch,TN,180,0,0,0.09208495169878006,0.7426016926765442,images_002/images/00002442_001.png,NIH-2442,PA,No Finding,25.0,0.09208493679761887,56,56,results/gradcam/cnn_nih_tn_idx0180.png
+NIH external,CNN from scratch,FP,647,0,1,0.9967869520187378,0.7426016926765442,images_005/images/00009900_000.png,NIH-9900,PA,No Finding,53.0,0.9967869520187378,56,56,results/gradcam/cnn_nih_fp_idx0647.png
+NIH external,CNN from scratch,FN,1800,1,0,0.07524454593658447,0.7426016926765442,images_011/images/00026729_000.png,NIH-26729,AP,Pneumonia,6.0,0.07524455338716507,56,56,results/gradcam/cnn_nih_fn_idx1800.png
+Kaggle test,ResNet50 transfer,TP,563,1,1,1.0,0.3234456181526184,,,,,,1.0,7,7,results/gradcam/resnet50_kaggle_tp_idx0563.png
+Kaggle test,ResNet50 transfer,TN,63,0,0,3.7837329728063196e-05,0.3234456181526184,,,,,,3.783675128943287e-05,7,7,results/gradcam/resnet50_kaggle_tn_idx0063.png
+Kaggle test,ResNet50 transfer,FP,144,0,1,0.9999524354934692,0.3234456181526184,,,,,,0.9999524354934692,7,7,results/gradcam/resnet50_kaggle_fp_idx0144.png
+Kaggle test,ResNet50 transfer,FN,391,1,0,0.0063928235322237015,0.3234456181526184,,,,,,0.006392786744982004,7,7,results/gradcam/resnet50_kaggle_fn_idx0391.png
+NIH external,ResNet50 transfer,TP,964,1,1,0.9999989867210388,0.3234456181526184,images_007/images/00013894_005.png,NIH-13894,AP,Atelectasis|Pneumonia,21.0,0.9999989867210388,7,7,results/gradcam/resnet50_nih_tp_idx0964.png
+NIH external,ResNet50 transfer,TN,1296,0,0,0.000886167399585247,0.3234456181526184,images_008/images/00018174_001.png,NIH-18174,PA,No Finding,25.0,0.0008861644892022014,7,7,results/gradcam/resnet50_nih_tn_idx1296.png
+NIH external,ResNet50 transfer,FP,299,0,1,0.9999991655349731,0.3234456181526184,images_003/images/00004472_000.png,NIH-4472,AP,No Finding,3.0,0.9999991655349731,7,7,results/gradcam/resnet50_nih_fp_idx0299.png
+NIH external,ResNet50 transfer,FN,819,1,0,0.00021039822604507208,0.3234456181526184,images_006/images/00011882_000.png,NIH-11882,PA,Pneumonia,16.0,0.0002104024461004883,7,7,results/gradcam/resnet50_nih_fn_idx0819.png

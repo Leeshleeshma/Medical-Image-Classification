@@ -1,0 +1,4 @@
+model,threshold,threshold_selected_on,target_specificity
+Dense baseline,0.8350412845611572,validation,0.95
+CNN from scratch,0.7426016926765442,validation,0.95
+ResNet50 transfer,0.3234456181526184,validation,0.95

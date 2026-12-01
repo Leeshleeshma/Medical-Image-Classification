@@ -1,0 +1,10 @@
+model,fraction_requested,images_train,checkpoint,source,epochs_run,seed
+Dense baseline,0.01,42,/Users/prernamallawat/Desktop/Albany/Fall 2026/AI/Medical-Image-Classification/results/data_efficiency/checkpoints/dense_001pct.keras,new_subset_training,5.0,42
+CNN from scratch,0.01,42,/Users/prernamallawat/Desktop/Albany/Fall 2026/AI/Medical-Image-Classification/results/data_efficiency/checkpoints/cnn_001pct.keras,new_subset_training,10.0,42
+ResNet50 transfer,0.01,42,/Users/prernamallawat/Desktop/Albany/Fall 2026/AI/Medical-Image-Classification/results/data_efficiency/checkpoints/resnet50_001pct.keras,new_subset_training,8.0,42
+Dense baseline,0.1,421,/Users/prernamallawat/Desktop/Albany/Fall 2026/AI/Medical-Image-Classification/results/data_efficiency/checkpoints/dense_010pct.keras,new_subset_training,10.0,42
+CNN from scratch,0.1,421,/Users/prernamallawat/Desktop/Albany/Fall 2026/AI/Medical-Image-Classification/results/data_efficiency/checkpoints/cnn_010pct.keras,new_subset_training,7.0,42
+ResNet50 transfer,0.1,421,/Users/prernamallawat/Desktop/Albany/Fall 2026/AI/Medical-Image-Classification/results/data_efficiency/checkpoints/resnet50_010pct.keras,new_subset_training,8.0,42
+Dense baseline,1.0,4181,/Users/prernamallawat/Desktop/Albany/Fall 2026/AI/Medical-Image-Classification/models/dense_baseline.keras,reused_original_full_data_checkpoint,,42
+CNN from scratch,1.0,4181,/Users/prernamallawat/Desktop/Albany/Fall 2026/AI/Medical-Image-Classification/models/cnn_from_scratch.keras,reused_original_full_data_checkpoint,,42
+ResNet50 transfer,1.0,4181,/Users/prernamallawat/Desktop/Albany/Fall 2026/AI/Medical-Image-Classification/models/resnet50_transfer.keras,reused_original_full_data_checkpoint,,42

@@ -1,0 +1,4 @@
+fraction_requested,images,fraction_actual,normal_images,pneumonia_images,patient_ids
+0.01,42,0.010045443673762257,11,31,26
+0.1,421,0.10069361396795025,108,313,231
+1.0,4181,1.0,1081,3100,2288
